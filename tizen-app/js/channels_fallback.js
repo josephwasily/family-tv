@@ -1,48 +1,66 @@
 window.FAMILY_TV_FALLBACK = [
   {
+    "name": "الكرمة العائلة • Alkarma Family",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/1sQ3E3y.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة • Alkarma ME",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/1sQ3E3y.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة تلمذة • Alkarma ME2",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/1sQ3E3y.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة تسبيح • Alkarma Praise",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/1sQ3E3y.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة أمريكا وكندا • Alkarma NA",
+    "url": "https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmana1.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/1sQ3E3y.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة شباب • Alkarma Youth",
+    "url": "https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/1sQ3E3y.png",
+    "group": "christian"
+  },
+  {
     "name": "أغابي • Aghapy TV",
     "url": "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",
     "group": "christian"
   },
   {
-    "name": "سي تي في • CTV",
+    "name": "سي تي في • CTV Egypt",
     "url": "https://ctv.icopts.app/CTV/index.fmp4.m3u8",
     "logo": "https://www.ctvchannel.tv/images/CTV-logo-white.png",
     "group": "christian"
   },
   {
-    "name": "الكرمة العائلة • Alkarma Family",
-    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/yUEuQA2.png",
+    "name": "لوجوس • Logos TV",
+    "url": "https://5aafcc5de91f1.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/h8DioXU.png",
     "group": "christian"
   },
   {
-    "name": "الكرمة • Alkarma ME",
-    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/6OmNw5A.png",
+    "name": "المجد • Almagd TV",
+    "url": "https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/3pUik3b.png",
     "group": "christian"
   },
   {
-    "name": "الكرمة تلمذة • Alkarma ME2",
-    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/t2ZkRbr.png",
-    "group": "christian"
-  },
-  {
-    "name": "الكرمة تسبيح • Alkarma Praise",
-    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/bJLKkou.png",
-    "group": "christian"
-  },
-  {
-    "name": "كوجي • Koogi TV",
-    "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/zojMTP9.png",
-    "group": "christian"
-  },
-  {
-    "name": "الحرية • Al Horreya",
+    "name": "الحرية • Al Horreya TV",
     "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
     "logo": "https://i.imgur.com/EK75DMJ.png",
     "group": "christian"
@@ -54,21 +72,39 @@ window.FAMILY_TV_FALLBACK = [
     "group": "christian"
   },
   {
-    "name": "سات 7 كيدز • SAT-7 Kids",
-    "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
-    "logo": "https://i.imgur.com/M0ik0i2.png",
-    "group": "christian"
-  },
-  {
     "name": "نورسات • Noursat",
     "url": "https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
     "logo": "https://i.imgur.com/6Zs5rx4.png",
     "group": "christian"
   },
   {
-    "name": "الحياة • Al Hayat",
+    "name": "نور القداس • Nour Al Koddass",
+    "url": "https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8",
+    "logo": "",
+    "group": "christian"
+  },
+  {
+    "name": "نور الشرق • Nour Al Sharq",
+    "url": "https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8",
+    "logo": "",
+    "group": "christian"
+  },
+  {
+    "name": "الحياة المسيحية • Al Hayat TV",
     "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
     "logo": "https://i.imgur.com/M8ZuzeB.png",
+    "group": "christian"
+  },
+  {
+    "name": "المعجزة • Miracle Channel",
+    "url": "https://live.miracleonline.org/hls/miracle1.m3u8",
+    "logo": "",
+    "group": "christian"
+  },
+  {
+    "name": "البشارة • Elbeshara GTV",
+    "url": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/b0Wx7pE.png",
     "group": "christian"
   },
   {
@@ -81,6 +117,12 @@ window.FAMILY_TV_FALLBACK = [
     "name": "شاريتي • Charity TV",
     "url": "https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
     "logo": "https://i.imgur.com/U9z8WBY.png",
+    "group": "christian"
+  },
+  {
+    "name": "لوف وورلد عربي • LoveWorld Arabic",
+    "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
+    "logo": "https://i.imgur.com/KYMjRjK.png",
     "group": "christian"
   },
   {
@@ -154,5 +196,23 @@ window.FAMILY_TV_FALLBACK = [
     "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
     "logo": "https://i.imgur.com/9HREF7o.png",
     "group": "egyptian"
+  },
+  {
+    "name": "إكسترا لايف • Extra Live",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
+    "logo": "https://i.imgur.com/Cv2O0Cj.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "كوجي • Koogi TV",
+    "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/zojMTP9.png",
+    "group": "christian"
+  },
+  {
+    "name": "سات 7 كيدز • SAT-7 Kids",
+    "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist.m3u8",
+    "logo": "",
+    "group": "christian"
   }
 ];
