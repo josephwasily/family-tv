@@ -275,13 +275,6 @@
     },
     {
       "title": "35",
-      "titleFooter": "صدى البلد • Sada El Balad",
-      "playerLabel": "صدى البلد • Sada El Balad",
-      "action": "link:https://www.youtube.com/embed/live_stream?channel=UCJWuV-EkLmRrGZ4afwUBenw&autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
-      "background": "#1E3A2F"
-    },
-    {
-      "title": "36",
       "titleFooter": "النيل دراما • Nile Drama",
       "playerLabel": "النيل دراما • Nile Drama",
       "action": "video:http://185.9.2.18/chid_352/index.m3u8",
@@ -289,7 +282,7 @@
       "image": "https://i.imgur.com/FasJFMM.png"
     },
     {
-      "title": "37",
+      "title": "36",
       "titleFooter": "القاهرة الإخبارية",
       "playerLabel": "القاهرة الإخبارية",
       "action": "video:http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
@@ -297,7 +290,7 @@
       "image": "https://i.imgur.com/37t7yfO.png"
     },
     {
-      "title": "38",
+      "title": "37",
       "titleFooter": "إكسترا نيوز • Extra News",
       "playerLabel": "إكسترا نيوز • Extra News",
       "action": "video:http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
@@ -305,7 +298,7 @@
       "image": "https://i.imgur.com/9HREF7o.png"
     },
     {
-      "title": "39",
+      "title": "38",
       "titleFooter": "إكسترا لايف • Extra Live",
       "playerLabel": "إكسترا لايف • Extra Live",
       "action": "video:http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8",
@@ -313,7 +306,7 @@
       "image": "https://i.imgur.com/Cv2O0Cj.png"
     },
     {
-      "title": "40",
+      "title": "39",
       "titleFooter": "كوجي • Koogi TV",
       "playerLabel": "كوجي • Koogi TV",
       "action": "video:https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
@@ -321,7 +314,7 @@
       "image": "https://i.imgur.com/zojMTP9.png"
     },
     {
-      "title": "41",
+      "title": "40",
       "titleFooter": "سات 7 كيدز • SAT-7 Kids",
       "playerLabel": "سات 7 كيدز • SAT-7 Kids",
       "action": "video:https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist.m3u8",
