@@ -1,0 +1,158 @@
+window.FAMILY_TV_FALLBACK = [
+  {
+    "name": "أغابي • Aghapy TV",
+    "url": "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",
+    "group": "christian"
+  },
+  {
+    "name": "سي تي في • CTV",
+    "url": "https://ctv.icopts.app/CTV/index.fmp4.m3u8",
+    "logo": "https://www.ctvchannel.tv/images/CTV-logo-white.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة العائلة • Alkarma Family",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/yUEuQA2.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة • Alkarma ME",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/6OmNw5A.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة تلمذة • Alkarma ME2",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/t2ZkRbr.png",
+    "group": "christian"
+  },
+  {
+    "name": "الكرمة تسبيح • Alkarma Praise",
+    "url": "https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/bJLKkou.png",
+    "group": "christian"
+  },
+  {
+    "name": "كوجي • Koogi TV",
+    "url": "https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/zojMTP9.png",
+    "group": "christian"
+  },
+  {
+    "name": "الحرية • Al Horreya",
+    "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
+    "logo": "https://i.imgur.com/EK75DMJ.png",
+    "group": "christian"
+  },
+  {
+    "name": "سات 7 عربي • SAT-7 Arabic",
+    "url": "https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8",
+    "logo": "",
+    "group": "christian"
+  },
+  {
+    "name": "سات 7 كيدز • SAT-7 Kids",
+    "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
+    "logo": "https://i.imgur.com/M0ik0i2.png",
+    "group": "christian"
+  },
+  {
+    "name": "نورسات • Noursat",
+    "url": "https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
+    "logo": "https://i.imgur.com/6Zs5rx4.png",
+    "group": "christian"
+  },
+  {
+    "name": "الحياة • Al Hayat",
+    "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+    "logo": "https://i.imgur.com/M8ZuzeB.png",
+    "group": "christian"
+  },
+  {
+    "name": "الشباب المسيحي • CYC",
+    "url": "http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/61eV77C.png",
+    "group": "christian"
+  },
+  {
+    "name": "شاريتي • Charity TV",
+    "url": "https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
+    "logo": "https://i.imgur.com/U9z8WBY.png",
+    "group": "christian"
+  },
+  {
+    "name": "MBC مصر • Masr",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
+    "logo": "https://i.imgur.com/o2elx0u.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "MBC مصر 2 • Masr 2",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
+    "logo": "https://i.imgur.com/KHo7Gtn.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "MBC مصر دراما",
+    "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
+    "logo": "https://media0070.elcinema.com/tvguide/1399_1.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "CBC • سي بي سي",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8",
+    "logo": "https://i.imgur.com/8apNaLP.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "CBC دراما • Drama",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8",
+    "logo": "https://i.imgur.com/I8YdakH.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "CBC سفرة • Sofra",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8",
+    "logo": "https://i.imgur.com/YAdk2WR.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "DMC • دي إم سي",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
+    "logo": "https://i.imgur.com/iy70Xxr.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "DMC دراما • Drama",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8",
+    "logo": "https://i.imgur.com/OOXylJI.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "النيل دراما • Nile Drama",
+    "url": "http://185.9.2.18/chid_352/index.m3u8",
+    "logo": "https://i.imgur.com/FasJFMM.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "روتانا سينما مصر",
+    "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
+    "logo": "https://i.imgur.com/dGlKoLW.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "القاهرة الإخبارية",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8",
+    "logo": "https://i.imgur.com/37t7yfO.png",
+    "group": "egyptian"
+  },
+  {
+    "name": "إكسترا نيوز • Extra News",
+    "url": "http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8",
+    "logo": "https://i.imgur.com/9HREF7o.png",
+    "group": "egyptian"
+  }
+];

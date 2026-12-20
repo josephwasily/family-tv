@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=1920, height=1080, initial-scale=1.0, user-scalable=no"/>
+  <title>قنوات البيت • Family TV</title>
+  <link rel="stylesheet" href="css/style.css"/>
+  <script type="text/javascript" src="$WEBAPIS/webapis/webapis.js"></script>
+</head>
+<body>
+  <!-- Samsung AVPlay hardware decoding surface -->
+  <object id="av-player" type="application/avplayer"></object>
+
+  <!-- HTML5 fallback video element -->
+  <video id="html5-player" playsinline autoplay></video>
+
+  <!-- Loading / Status overlay -->
+  <div id="status-overlay" class="hidden">
+    <div class="status-box">
+      <div class="spinner" id="status-spinner"></div>
+      <div id="status-title">جاري التحميل...</div>
+      <div id="status-sub"></div>
+    </div>
+  </div>
+
+  <!-- Direct number input box (top-left in RTL -> top-right visually) -->
+  <div id="digit-box" class="hidden">
+    <span id="digit-value">--</span>
+  </div>
+
+  <!-- Bottom Live-TV Channel Info Banner -->
+  <div id="info-banner" class="hidden">
+    <div id="banner-num">01</div>
+    <div class="banner-body">
+      <div id="banner-group">قنوات مسيحية</div>
+      <div id="banner-name">أغابي • Aghapy TV</div>
+      <div id="banner-hints">
+        <span>CH ▲▼ للتغيير</span>
+        <span>•</span>
+        <span>OK قائمة القنوات</span>
+        <span>•</span>
+        <span>0-9 رقم القناة</span>
+      </div>
+    </div>
+    <div id="banner-live"><span class="live-dot"></span> LIVE</div>
+  </div>
+
+  <!-- Side Channel List Drawer (opens with OK / Guide / CH List / Left / Right) -->
+  <div id="channel-drawer" class="hidden">
+    <div class="drawer-header">
+      <div class="drawer-title">قائمة القنوات</div>
+      <div class="drawer-sub">Family TV • اضغط OK للمشاهدة</div>
+    </div>
+    <div id="drawer-list"></div>
+    <div class="drawer-footer">
+      <span class="chip red">أحمر: مسيحي 1</span>
+      <span class="chip green">أخضر: مصري 15</span>
+      <span class="chip gray">Back: إغلاق</span>
+    </div>
+  </div>
+
+  <script src="js/channels_fallback.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
