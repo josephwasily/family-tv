@@ -210,6 +210,20 @@ window.FAMILY_TV_FALLBACK = [
     "type": "hls"
   },
   {
+    "name": "فتافيت • Fatafeat",
+    "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8",
+    "logo": "",
+    "group": "egyptian",
+    "type": "hls"
+  },
+  {
+    "name": "مطبخ الأردن • Jordan Kitchen",
+    "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8",
+    "logo": "",
+    "group": "egyptian",
+    "type": "hls"
+  },
+  {
     "name": "DMC • دي إم سي",
     "url": "http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8",
     "logo": "https://i.imgur.com/iy70Xxr.png",
@@ -234,13 +248,6 @@ window.FAMILY_TV_FALLBACK = [
     "name": "النيل دراما • Nile Drama",
     "url": "http://185.9.2.18/chid_352/index.m3u8",
     "logo": "https://i.imgur.com/FasJFMM.png",
-    "group": "egyptian",
-    "type": "hls"
-  },
-  {
-    "name": "روتانا سينما مصر",
-    "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
-    "logo": "https://i.imgur.com/dGlKoLW.png",
     "group": "egyptian",
     "type": "hls"
   },
