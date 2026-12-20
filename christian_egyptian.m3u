@@ -1,0 +1,85 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AghapyTV.eg@SD" tvg-chno="1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg" group-title="Christian Arabic",Aghapy TV
+https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CopticTV.eg@SD" tvg-chno="2" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" group-title="Christian Arabic",CTV Egypt (Coptic TV)
+https://ctv.icopts.app/CTV/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVFamily.us@SD" tvg-chno="3" tvg-logo="https://i.imgur.com/yUEuQA2.png" group-title="Christian Arabic",Alkarma TV Family
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVMiddleEast.us@SD" tvg-chno="4" tvg-logo="https://i.imgur.com/6OmNw5A.png" group-title="Christian Arabic",Alkarma TV Middle East
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVTalmazaDiscipleship.us@SD" tvg-chno="5" tvg-logo="https://i.imgur.com/t2ZkRbr.png" group-title="Christian Arabic",Alkarma TV Talmaza (ME2)
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVPraise.us@SD" tvg-chno="6" tvg-logo="https://i.imgur.com/bJLKkou.png" group-title="Christian Arabic",Alkarma TV Praise
+https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlkarmaTVYouthEnglish.us@SD" tvg-chno="7" tvg-logo="https://i.imgur.com/kpuO8m7.png" group-title="Christian Arabic",Alkarma TV Youth & English
+https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="KoogiTV.eg@SD" tvg-chno="8" tvg-logo="https://i.imgur.com/zojMTP9.png" group-title="Christian Arabic",Koogi TV
+https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlHorreyaTV.us@SD" tvg-chno="9" tvg-logo="https://i.imgur.com/EK75DMJ.png" group-title="Christian Arabic",Al Horreya TV
+http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
+#EXTINF:-1 tvg-id="Sat7Arabic.cy@SD" tvg-chno="10" group-title="Christian Arabic",SAT-7 Arabic
+https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Sat7Kids.cy@SD" tvg-chno="11" tvg-logo="https://i.imgur.com/M0ik0i2.png" group-title="Christian Arabic",SAT-7 Kids
+https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="Noursat.lb@SD" tvg-chno="12" tvg-logo="https://i.imgur.com/6Zs5rx4.png" group-title="Christian Arabic",Noursat
+https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-id="NoursatEnglish.lb@SD" tvg-chno="13" tvg-logo="https://i.imgur.com/RC5Kw82.png" group-title="Christian Arabic",Noursat English
+https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="AlHayatTV.us@SD" tvg-chno="14" tvg-logo="https://i.imgur.com/M8ZuzeB.png" group-title="Christian Arabic",Al Hayat TV (Christian)
+https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="ChristianYouthChannelCYC.us@SD" tvg-chno="15" tvg-logo="https://i.imgur.com/61eV77C.png" group-title="Christian Arabic",CYC (Christian Youth)
+http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="CharityTV.lb@SD" tvg-chno="16" tvg-logo="https://i.imgur.com/U9z8WBY.png" group-title="Christian Arabic",Charity TV
+https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="SBNTVGlobal.us@SD" tvg-chno="17" tvg-logo="https://i.imgur.com/NJu6oYB.png" group-title="Christian Arabic",SBN TV Global
+https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8
+#EXTINF:-1 tvg-id="LogosTVEnglish.us@SD" tvg-chno="18" tvg-logo="https://i.imgur.com/LDfEK81.png" group-title="Christian Arabic",Logos TV English
+https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8
+#EXTINF:-1 tvg-id="ElbesharaGTV.us@SD" tvg-chno="19" tvg-logo="https://i.imgur.com/b0Wx7pE.png" group-title="Christian Arabic",Elbeshara GTV
+http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="MBCMasr.eg@SD" tvg-chno="20" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="Egyptian",MBC Masr
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasr2.eg@SD" tvg-chno="21" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="Egyptian",MBC Masr 2
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
+#EXTINF:-1 tvg-id="MBCMasrDrama.sa@SD" tvg-chno="22" tvg-logo="https://media0070.elcinema.com/tvguide/1399_1.png" group-title="Egyptian",MBC Masr Drama
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="MBC1Egypt.eg@HD" tvg-chno="23" tvg-logo="https://i.imgur.com/CiA3plN.png" group-title="Egyptian",MBC 1 Egypt
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8
+#EXTINF:-1 tvg-id="CBC.eg@SD" tvg-chno="24" tvg-logo="https://i.imgur.com/8apNaLP.png" group-title="Egyptian",CBC Egypt
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+#EXTINF:-1 tvg-id="CBCDrama.eg@SD" tvg-chno="25" tvg-logo="https://i.imgur.com/I8YdakH.png" group-title="Egyptian",CBC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
+#EXTINF:-1 tvg-id="CBCSofra.eg@SD" tvg-chno="26" tvg-logo="https://i.imgur.com/YAdk2WR.png" group-title="Egyptian",CBC Sofra
+http://edge01.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
+#EXTINF:-1 tvg-id="DMC.eg@SD" tvg-chno="27" tvg-logo="https://i.imgur.com/iy70Xxr.png" group-title="Egyptian",DMC
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 tvg-id="DMCDrama.eg@SD" tvg-chno="28" tvg-logo="https://i.imgur.com/OOXylJI.png" group-title="Egyptian",DMC Drama
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
+#EXTINF:-1 tvg-id="NileDrama.eg@SD" tvg-chno="29" tvg-logo="https://i.imgur.com/FasJFMM.png" group-title="Egyptian",Nile Drama
+http://185.9.2.18/chid_352/index.m3u8
+#EXTINF:-1 tvg-id="AlQaheraNews.eg@SD" tvg-chno="30" tvg-logo="https://i.imgur.com/37t7yfO.png" group-title="Egyptian",Al Qahera News
+http://edge01.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
+#EXTINF:-1 tvg-id="ExtraNews.eg@SD" tvg-chno="31" tvg-logo="https://i.imgur.com/9HREF7o.png" group-title="Egyptian",Extra News
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_news/index.m3u8
+#EXTINF:-1 tvg-id="ExtraLive.eg@SD" tvg-chno="32" tvg-logo="https://i.imgur.com/Cv2O0Cj.png" group-title="Egyptian",Extra Live
+http://edge01.cdn.omxx.net/live/ar/eg/xx/extra_live/index.m3u8
+#EXTINF:-1 tvg-id="AlGhadTV.eg@SD" tvg-chno="33" tvg-logo="https://i.imgur.com/ga6NXb9.png" group-title="Egyptian",Al Ghad TV
+https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
+#EXTINF:-1 tvg-id="RotanaCinemaEgypt.eg@SD" tvg-chno="34" tvg-logo="https://i.imgur.com/dGlKoLW.png" group-title="Egyptian",Rotana Cinema Egypt
+https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="MixBelAraby.eg@SD" tvg-chno="35" tvg-logo="https://i.imgur.com/KucgM9c.png" group-title="Egyptian",Mix Bel Araby
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_bel_araby/index.m3u8
+#EXTINF:-1 tvg-id="MixOne.eg@SD" tvg-chno="36" tvg-logo="https://scontent.floo1-1.fna.fbcdn.net/v/t39.30808-6/277225837_134631645766228_3889156647454421731_n.jpg?stp=dst-webp_fr_q70&_nc_cat=1&ccb=1-7&_nc_sid=cc3e7e&_nc_ohc=kFRrEz9jc2UQ7kNvwGIAtX_&_nc_oc=AdoHsQx7tz23W4REn45miRcK4oo42U7AMq5U2EBpL9724IBXmEeb2XELQuG5Mng42n0&_nc_zt=23&_nc_ht=scontent.floo1-1.fna&_nc_gid=VmNZ5nyt-Lof-U1DQMyf_A&_nc_ss=7b389&oh=00_AQV0xoPjQzhlEKZ3hlWeevvqvWecFjA4gBqbBdf48z27Iw&oe=6B2A0875" group-title="Egyptian",Mix One
+http://edge01.cdn.omxx.net/live/ar/eg/xx/mix_one/index.m3u8
+#EXTINF:-1 tvg-id="HyaTV.eg@SD" tvg-chno="37" tvg-logo="https://i.imgur.com/XjBIi0e.png" group-title="Egyptian",Hya TV
+http://edge01.cdn.omxx.net/live/ar/eg/xx/hya/index.m3u8
+#EXTINF:-1 tvg-id="WatanTV.eg@SD" tvg-chno="38" tvg-logo="https://i.imgur.com/pZyKaUH.png" group-title="Egyptian",Watan TV
+https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
+#EXTINF:-1 tvg-id="MekameleenTV.tr@SD" tvg-chno="39" tvg-logo="https://i.imgur.com/q7iVchl.png" group-title="Egyptian",Mekameleen TV
+https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="ATVSat.us@SD" tvg-chno="40" tvg-logo="https://i.imgur.com/pwM5txv.png" group-title="Egyptian",ATVSat
+https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="NogoumFMTV.eg@SD" tvg-chno="41" tvg-logo="https://i.imgur.com/krp3kgv.png" group-title="Egyptian",Nogoum FM TV
+https://nogoumtv.nrpstream.com/hls/stream.m3u8
+#EXTINF:-1 tvg-id="ElRadio9090FM.eg@SD" tvg-chno="42" tvg-logo="https://www.9090.fm/images/logo.png" group-title="Egyptian",El Radio 9090 FM
+https://9090video.mobtada.com/hls/stream.m3u8

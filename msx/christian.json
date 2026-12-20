@@ -1,0 +1,125 @@
+{
+  "type": "list",
+  "headline": "Christian Arabic Channels",
+  "template": {
+    "type": "separate",
+    "layout": "0,0,4,3",
+    "imageFiller": "height-center",
+    "color": "msx-glass"
+  },
+  "items": [
+    {
+      "title": "1. Aghapy TV",
+      "playerLabel": "Aghapy TV",
+      "action": "video:https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg"
+    },
+    {
+      "title": "2. CTV Egypt (Coptic TV)",
+      "playerLabel": "CTV Egypt (Coptic TV)",
+      "action": "video:https://ctv.icopts.app/CTV/index.fmp4.m3u8",
+      "image": "https://www.ctvchannel.tv/images/CTV-logo-white.png"
+    },
+    {
+      "title": "3. Alkarma TV Family",
+      "playerLabel": "Alkarma TV Family",
+      "action": "video:https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmaNA2.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/yUEuQA2.png"
+    },
+    {
+      "title": "4. Alkarma TV Middle East",
+      "playerLabel": "Alkarma TV Middle East",
+      "action": "video:https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame1.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/6OmNw5A.png"
+    },
+    {
+      "title": "5. Alkarma TV Talmaza (ME2)",
+      "playerLabel": "Alkarma TV Talmaza (ME2)",
+      "action": "video:https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmame2.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/t2ZkRbr.png"
+    },
+    {
+      "title": "6. Alkarma TV Praise",
+      "playerLabel": "Alkarma TV Praise",
+      "action": "video:https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/bJLKkou.png"
+    },
+    {
+      "title": "7. Alkarma TV Youth & English",
+      "playerLabel": "Alkarma TV Youth & English",
+      "action": "video:https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/kpuO8m7.png"
+    },
+    {
+      "title": "8. Koogi TV",
+      "playerLabel": "Koogi TV",
+      "action": "video:https://5d658d7e9f562.streamlock.net/koogi.tv/koogi.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/zojMTP9.png"
+    },
+    {
+      "title": "9. Al Horreya TV",
+      "playerLabel": "Al Horreya TV",
+      "action": "video:http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
+      "image": "https://i.imgur.com/EK75DMJ.png"
+    },
+    {
+      "title": "10. SAT-7 Arabic",
+      "playerLabel": "SAT-7 Arabic",
+      "action": "video:https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8"
+    },
+    {
+      "title": "11. SAT-7 Kids",
+      "playerLabel": "SAT-7 Kids",
+      "action": "video:https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
+      "image": "https://i.imgur.com/M0ik0i2.png"
+    },
+    {
+      "title": "12. Noursat",
+      "playerLabel": "Noursat",
+      "action": "video:https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
+      "image": "https://i.imgur.com/6Zs5rx4.png"
+    },
+    {
+      "title": "13. Noursat English",
+      "playerLabel": "Noursat English",
+      "action": "video:https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/RC5Kw82.png"
+    },
+    {
+      "title": "14. Al Hayat TV (Christian)",
+      "playerLabel": "Al Hayat TV (Christian)",
+      "action": "video:https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+      "image": "https://i.imgur.com/M8ZuzeB.png"
+    },
+    {
+      "title": "15. CYC (Christian Youth)",
+      "playerLabel": "CYC (Christian Youth)",
+      "action": "video:http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/61eV77C.png"
+    },
+    {
+      "title": "16. Charity TV",
+      "playerLabel": "Charity TV",
+      "action": "video:https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
+      "image": "https://i.imgur.com/U9z8WBY.png"
+    },
+    {
+      "title": "17. SBN TV Global",
+      "playerLabel": "SBN TV Global",
+      "action": "video:https://watch.sardius.media/channels/Ea867F3e1F56B06/site_8D363D13Eb/live.m3u8",
+      "image": "https://i.imgur.com/NJu6oYB.png"
+    },
+    {
+      "title": "18. Logos TV English",
+      "playerLabel": "Logos TV English",
+      "action": "video:https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8",
+      "image": "https://i.imgur.com/LDfEK81.png"
+    },
+    {
+      "title": "19. Elbeshara GTV",
+      "playerLabel": "Elbeshara GTV",
+      "action": "video:http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8",
+      "image": "https://i.imgur.com/b0Wx7pE.png"
+    }
+  ]
+}

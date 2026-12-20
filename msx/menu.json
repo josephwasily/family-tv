@@ -1,0 +1,15 @@
+{
+  "headline": "Christian & Egyptian TV",
+  "menu": [
+    {
+      "icon": "live-tv",
+      "label": "Christian Arabic (19)",
+      "data": "{PREFIX}{SERVER}/msx/christian.json"
+    },
+    {
+      "icon": "tv",
+      "label": "Egyptian (23)",
+      "data": "{PREFIX}{SERVER}/msx/egyptian.json"
+    }
+  ]
+}
