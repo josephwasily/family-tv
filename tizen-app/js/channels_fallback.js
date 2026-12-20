@@ -57,7 +57,7 @@ window.FAMILY_TV_FALLBACK = [
   },
   {
     "name": "الكرازة • El Keraza TV",
-    "url": "https://www.youtube.com/embed/-l1M3OjXeCI?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
+    "url": "https://www.youtube.com/embed/FMizzhWP99g?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
     "logo": "",
     "group": "christian",
     "type": "youtube"
