@@ -60,6 +60,12 @@ window.FAMILY_TV_FALLBACK = [
     "group": "christian"
   },
   {
+    "name": "الملكوت • Almalakoot Sat",
+    "url": "https://fastly.live.brightcove.com/6405556448112/eu-central-1/6415808954001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibGswN2VmLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTgwODk1NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA4OTU0MDAxIl0sImp0aSI6IjY0MDU1NTY0NDgxMTIifQ.6BHQLmmOL7usuUyHCJfalya03M5fnMbecabt4hQfbgk/playlist-hls.m3u8",
+    "logo": "",
+    "group": "christian"
+  },
+  {
     "name": "الحرية • Al Horreya TV",
     "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
     "logo": "https://i.imgur.com/EK75DMJ.png",
