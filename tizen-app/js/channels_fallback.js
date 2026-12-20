@@ -224,6 +224,13 @@ window.FAMILY_TV_FALLBACK = [
     "type": "hls"
   },
   {
+    "name": "صدى البلد • Sada El Balad",
+    "url": "https://www.youtube.com/embed/live_stream?channel=UCJWuV-EkLmRrGZ4afwUBenw&autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
+    "logo": "",
+    "group": "egyptian",
+    "type": "youtube"
+  },
+  {
     "name": "النيل دراما • Nile Drama",
     "url": "http://185.9.2.18/chid_352/index.m3u8",
     "logo": "https://i.imgur.com/FasJFMM.png",
