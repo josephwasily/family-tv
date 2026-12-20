@@ -4,6 +4,8 @@
   var REMOTE_JSON_URL = "https://josephwasily.github.io/family-tv/msx/channels.json";
   var STORAGE_LAST_KEY = "familytv_last_idx";
   var STORAGE_CACHE_KEY = "familytv_channels_cache";
+  var STORAGE_VER_KEY = "familytv_cache_ver";
+  var CACHE_VERSION = "2";
 
   var channels = (window.FAMILY_TV_FALLBACK || []).slice();
   var currentIdx = 0;
@@ -13,6 +15,7 @@
   var digitBuffer = "";
   var digitTimer = null;
   var retryTimer = null;
+  var watchdogTimer = null;
   var retryCount = 0;
   var activeEngine = "none"; // "avplay" | "html5" | "youtube"
 
@@ -184,11 +187,19 @@
     drawer.classList.add("hidden");
   }
 
-  function stopPlayers() {
+  function clearTimers() {
     if (retryTimer) {
       clearTimeout(retryTimer);
       retryTimer = null;
     }
+    if (watchdogTimer) {
+      clearTimeout(watchdogTimer);
+      watchdogTimer = null;
+    }
+  }
+
+  function stopPlayers() {
+    clearTimers();
     if (activeEngine === "avplay") {
       try {
         var st = webapis.avplay.getState();
@@ -295,6 +306,17 @@
     ytPlayer.style.display = "none";
     ytShield.classList.add("hidden");
     avPlayerObj.style.display = "block";
+    // Watchdog: if AVPlay hangs on cold start without firing error, fallback to HTML5
+    if (watchdogTimer) clearTimeout(watchdogTimer);
+    watchdogTimer = setTimeout(function () {
+      if (idx === currentIdx && activeEngine === "avplay") {
+        try {
+          if (webapis.avplay.getState() === "PLAYING") return;
+        } catch (e) {}
+        stopPlayers();
+        playWithHTML5(ch, idx);
+      }
+    }, 9000);
     try {
       webapis.avplay.open(ch.url);
       webapis.avplay.setDisplayRect(0, 0, 1920, 1080);
@@ -307,6 +329,7 @@
         },
         onbufferingcomplete: function () {
           if (idx === currentIdx) {
+            if (watchdogTimer) { clearTimeout(watchdogTimer); watchdogTimer = null; }
             retryCount = 0;
             hideStatus();
           }
@@ -325,6 +348,7 @@
           if (idx !== currentIdx) return;
           try {
             webapis.avplay.play();
+            if (watchdogTimer) { clearTimeout(watchdogTimer); watchdogTimer = null; }
             retryCount = 0;
             hideStatus();
           } catch (e) {
@@ -535,6 +559,10 @@
 
   function syncRemoteChannels() {
     try {
+      if (localStorage.getItem(STORAGE_VER_KEY) !== CACHE_VERSION) {
+        localStorage.removeItem(STORAGE_CACHE_KEY);
+        localStorage.setItem(STORAGE_VER_KEY, CACHE_VERSION);
+      }
       var cached = localStorage.getItem(STORAGE_CACHE_KEY);
       if (cached) {
         var parsedCache = JSON.parse(cached);
@@ -577,10 +605,32 @@
       var saved = parseInt(localStorage.getItem(STORAGE_LAST_KEY), 10);
       if (!isNaN(saved) && saved >= 0 && saved < channels.length) {
         currentIdx = saved;
+      } else {
+        currentIdx = 0;
       }
-    } catch (e) {}
+    } catch (e) {
+      currentIdx = 0;
+    }
 
-    tuneChannel(currentIdx);
+    // Show loading card immediately and let AVPlay surface initialize cleanly (prevents black screen on cold boot)
+    if (channels[currentIdx]) {
+      showStatus("جاري التشغيل...", pad2(currentIdx + 1) + " • " + channels[currentIdx].name, true);
+      showBanner(channels[currentIdx], currentIdx, 5000);
+    }
+    setTimeout(function () {
+      tuneChannel(currentIdx);
+    }, 450);
+
+    // Resume live video cleanly when returning from Home / standby (Instant On)
+    document.addEventListener("visibilitychange", function () {
+      if (document.hidden) {
+        stopPlayers();
+      } else {
+        setTimeout(function () {
+          tuneChannel(currentIdx);
+        }, 400);
+      }
+    });
   }
 
   window.addEventListener("load", init);
