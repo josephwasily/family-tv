@@ -42,6 +42,69 @@ window.FAMILY_TV_FALLBACK = [
     "type": "hls"
   },
   {
+    "name": "الملكوت • Almalakoot Sat",
+    "url": "https://fastly.live.brightcove.com/6405556448112/eu-central-1/6415808954001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibGswN2VmLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTgwODk1NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA4OTU0MDAxIl0sImp0aSI6IjY0MDU1NTY0NDgxMTIifQ.6BHQLmmOL7usuUyHCJfalya03M5fnMbecabt4hQfbgk/playlist-hls.m3u8",
+    "logo": "",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
+    "name": "سات 7 عربي • SAT-7 Arabic",
+    "url": "https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8",
+    "logo": "",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
+    "name": "الكرازة • El Keraza TV",
+    "url": "https://www.youtube.com/embed/-l1M3OjXeCI?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
+    "logo": "",
+    "group": "christian",
+    "type": "youtube"
+  },
+  {
+    "name": "الحرية • Al Horreya TV",
+    "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
+    "logo": "https://i.imgur.com/EK75DMJ.png",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
+    "name": "المجد • Almagd TV",
+    "url": "https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/3pUik3b.png",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
+    "name": "الحياة المسيحية • Al Hayat TV",
+    "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
+    "logo": "https://i.imgur.com/M8ZuzeB.png",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
+    "name": "المعجزة • Miracle Channel",
+    "url": "https://live.miracleonline.org/hls/miracle1.m3u8",
+    "logo": "",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
+    "name": "البشارة • Elbeshara GTV",
+    "url": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/b0Wx7pE.png",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
+    "name": "لوف وورلد عربي • LoveWorld Arabic",
+    "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
+    "logo": "https://i.imgur.com/KYMjRjK.png",
+    "group": "christian",
+    "type": "hls"
+  },
+  {
     "name": "أغابي • Aghapy TV",
     "url": "https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg",
@@ -70,37 +133,9 @@ window.FAMILY_TV_FALLBACK = [
     "type": "hls"
   },
   {
-    "name": "المجد • Almagd TV",
-    "url": "https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/3pUik3b.png",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
-    "name": "الملكوت • Almalakoot Sat",
-    "url": "https://fastly.live.brightcove.com/6405556448112/eu-central-1/6415808954001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibGswN2VmLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTgwODk1NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA4OTU0MDAxIl0sImp0aSI6IjY0MDU1NTY0NDgxMTIifQ.6BHQLmmOL7usuUyHCJfalya03M5fnMbecabt4hQfbgk/playlist-hls.m3u8",
-    "logo": "",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
-    "name": "الكرازة • El Keraza TV",
-    "url": "https://www.youtube.com/embed/-l1M3OjXeCI?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
-    "logo": "",
-    "group": "christian",
-    "type": "youtube"
-  },
-  {
-    "name": "الحرية • Al Horreya TV",
-    "url": "http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
-    "logo": "https://i.imgur.com/EK75DMJ.png",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
-    "name": "سات 7 عربي • SAT-7 Arabic",
-    "url": "https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8",
-    "logo": "",
+    "name": "الشباب المسيحي • CYC",
+    "url": "http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8",
+    "logo": "https://i.imgur.com/61eV77C.png",
     "group": "christian",
     "type": "hls"
   },
@@ -126,44 +161,9 @@ window.FAMILY_TV_FALLBACK = [
     "type": "hls"
   },
   {
-    "name": "الحياة المسيحية • Al Hayat TV",
-    "url": "https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
-    "logo": "https://i.imgur.com/M8ZuzeB.png",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
-    "name": "المعجزة • Miracle Channel",
-    "url": "https://live.miracleonline.org/hls/miracle1.m3u8",
-    "logo": "",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
-    "name": "البشارة • Elbeshara GTV",
-    "url": "http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/b0Wx7pE.png",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
-    "name": "الشباب المسيحي • CYC",
-    "url": "http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8",
-    "logo": "https://i.imgur.com/61eV77C.png",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
     "name": "شاريتي • Charity TV",
     "url": "https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
     "logo": "https://i.imgur.com/U9z8WBY.png",
-    "group": "christian",
-    "type": "hls"
-  },
-  {
-    "name": "لوف وورلد عربي • LoveWorld Arabic",
-    "url": "https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
-    "logo": "https://i.imgur.com/KYMjRjK.png",
     "group": "christian",
     "type": "hls"
   },

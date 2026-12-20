@@ -11,38 +11,38 @@ https://58cc65c534c67.streamlock.net/alkarmatv.com/alkarmapa.smil/playlist.m3u8
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmana1.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="6" tvg-logo="https://i.imgur.com/1sQ3E3y.png" group-title="Christian Arabic",الكرمة شباب • Alkarma Youth
 https://5aafcc5de91f1.streamlock.net/alkarmatv.com/alkarmaus.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="7" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg" group-title="Christian Arabic",أغابي • Aghapy TV
-https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="8" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" group-title="Christian Arabic",سي تي في • CTV Egypt
-https://ctv.icopts.app/CTV/index.fmp4.m3u8
-#EXTINF:-1 tvg-chno="9" tvg-logo="https://i.imgur.com/h8DioXU.png" group-title="Christian Arabic",لوجوس • Logos TV
-https://5aafcc5de91f1.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="7" group-title="Christian Arabic",الملكوت • Almalakoot Sat
+https://fastly.live.brightcove.com/6405556448112/eu-central-1/6415808954001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibGswN2VmLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTgwODk1NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA4OTU0MDAxIl0sImp0aSI6IjY0MDU1NTY0NDgxMTIifQ.6BHQLmmOL7usuUyHCJfalya03M5fnMbecabt4hQfbgk/playlist-hls.m3u8
+#EXTINF:-1 tvg-chno="8" group-title="Christian Arabic",سات 7 عربي • SAT-7 Arabic
+https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-logo="https://i.imgur.com/EK75DMJ.png" group-title="Christian Arabic",الحرية • Al Horreya TV
+http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-logo="https://i.imgur.com/3pUik3b.png" group-title="Christian Arabic",المجد • Almagd TV
 https://597f64b67707a.streamlock.net/almagd.tv/almagd.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="11" group-title="Christian Arabic",الملكوت • Almalakoot Sat
-https://fastly.live.brightcove.com/6405556448112/eu-central-1/6415808954001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibGswN2VmLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTgwODk1NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA4OTU0MDAxIl0sImp0aSI6IjY0MDU1NTY0NDgxMTIifQ.6BHQLmmOL7usuUyHCJfalya03M5fnMbecabt4hQfbgk/playlist-hls.m3u8
-#EXTINF:-1 tvg-chno="12" tvg-logo="https://i.imgur.com/EK75DMJ.png" group-title="Christian Arabic",الحرية • Al Horreya TV
-http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8
-#EXTINF:-1 tvg-chno="13" group-title="Christian Arabic",سات 7 عربي • SAT-7 Arabic
-https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="14" tvg-logo="https://i.imgur.com/6Zs5rx4.png" group-title="Christian Arabic",نورسات • Noursat
-https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="15" group-title="Christian Arabic",نور القداس • Nour Al Koddass
-https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="16" group-title="Christian Arabic",نور الشرق • Nour Al Sharq
-https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
-#EXTINF:-1 tvg-chno="17" tvg-logo="https://i.imgur.com/M8ZuzeB.png" group-title="Christian Arabic",الحياة المسيحية • Al Hayat TV
+#EXTINF:-1 tvg-chno="11" tvg-logo="https://i.imgur.com/M8ZuzeB.png" group-title="Christian Arabic",الحياة المسيحية • Al Hayat TV
 https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
-#EXTINF:-1 tvg-chno="18" group-title="Christian Arabic",المعجزة • Miracle Channel
+#EXTINF:-1 tvg-chno="12" group-title="Christian Arabic",المعجزة • Miracle Channel
 https://live.miracleonline.org/hls/miracle1.m3u8
-#EXTINF:-1 tvg-chno="19" tvg-logo="https://i.imgur.com/b0Wx7pE.png" group-title="Christian Arabic",البشارة • Elbeshara GTV
+#EXTINF:-1 tvg-chno="13" tvg-logo="https://i.imgur.com/b0Wx7pE.png" group-title="Christian Arabic",البشارة • Elbeshara GTV
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="20" tvg-logo="https://i.imgur.com/61eV77C.png" group-title="Christian Arabic",الشباب المسيحي • CYC
-http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="21" tvg-logo="https://i.imgur.com/U9z8WBY.png" group-title="Christian Arabic",شاريتي • Charity TV
-https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8
-#EXTINF:-1 tvg-chno="22" tvg-logo="https://i.imgur.com/KYMjRjK.png" group-title="Christian Arabic",لوف وورلد عربي • LoveWorld Arabic
+#EXTINF:-1 tvg-chno="14" tvg-logo="https://i.imgur.com/KYMjRjK.png" group-title="Christian Arabic",لوف وورلد عربي • LoveWorld Arabic
 https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="15" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg" group-title="Christian Arabic",أغابي • Aghapy TV
+https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png" group-title="Christian Arabic",سي تي في • CTV Egypt
+https://ctv.icopts.app/CTV/index.fmp4.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-logo="https://i.imgur.com/h8DioXU.png" group-title="Christian Arabic",لوجوس • Logos TV
+https://5aafcc5de91f1.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-logo="https://i.imgur.com/61eV77C.png" group-title="Christian Arabic",الشباب المسيحي • CYC
+http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="19" tvg-logo="https://i.imgur.com/6Zs5rx4.png" group-title="Christian Arabic",نورسات • Noursat
+https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-chno="20" group-title="Christian Arabic",نور القداس • Nour Al Koddass
+https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-chno="21" group-title="Christian Arabic",نور الشرق • Nour Al Sharq
+https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-logo="https://i.imgur.com/U9z8WBY.png" group-title="Christian Arabic",شاريتي • Charity TV
+https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 tvg-chno="23" tvg-logo="https://i.imgur.com/o2elx0u.png" group-title="Egyptian",MBC مصر • Masr
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8
 #EXTINF:-1 tvg-chno="24" tvg-logo="https://i.imgur.com/KHo7Gtn.png" group-title="Egyptian",MBC مصر 2 • Masr 2

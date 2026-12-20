@@ -60,34 +60,32 @@
     },
     {
       "title": "7",
-      "titleFooter": "أغابي • Aghapy TV",
-      "playerLabel": "أغابي • Aghapy TV",
-      "action": "video:https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
-      "background": "#16324F",
-      "image": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg"
+      "titleFooter": "الملكوت • Almalakoot Sat",
+      "playerLabel": "الملكوت • Almalakoot Sat",
+      "action": "video:https://fastly.live.brightcove.com/6405556448112/eu-central-1/6415808954001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibGswN2VmLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTgwODk1NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA4OTU0MDAxIl0sImp0aSI6IjY0MDU1NTY0NDgxMTIifQ.6BHQLmmOL7usuUyHCJfalya03M5fnMbecabt4hQfbgk/playlist-hls.m3u8",
+      "background": "#16324F"
     },
     {
       "title": "8",
-      "titleFooter": "سي تي في • CTV Egypt",
-      "playerLabel": "سي تي في • CTV Egypt",
-      "action": "video:https://ctv.icopts.app/CTV/index.fmp4.m3u8",
-      "background": "#16324F",
-      "image": "https://www.ctvchannel.tv/images/CTV-logo-white.png"
+      "titleFooter": "سات 7 عربي • SAT-7 Arabic",
+      "playerLabel": "سات 7 عربي • SAT-7 Arabic",
+      "action": "video:https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8",
+      "background": "#16324F"
     },
     {
       "title": "9",
-      "titleFooter": "مي سات • ME Sat",
-      "playerLabel": "مي سات • ME Sat",
-      "action": "link:https://www.youtube.com/embed/XLSjQgqldkM?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
+      "titleFooter": "الكرازة • El Keraza TV",
+      "playerLabel": "الكرازة • El Keraza TV",
+      "action": "link:https://www.youtube.com/embed/-l1M3OjXeCI?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
       "background": "#16324F"
     },
     {
       "title": "10",
-      "titleFooter": "لوجوس • Logos TV",
-      "playerLabel": "لوجوس • Logos TV",
-      "action": "video:https://5aafcc5de91f1.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8",
+      "titleFooter": "الحرية • Al Horreya TV",
+      "playerLabel": "الحرية • Al Horreya TV",
+      "action": "video:http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
       "background": "#16324F",
-      "image": "https://i.imgur.com/h8DioXU.png"
+      "image": "https://i.imgur.com/EK75DMJ.png"
     },
     {
       "title": "11",
@@ -99,57 +97,6 @@
     },
     {
       "title": "12",
-      "titleFooter": "الملكوت • Almalakoot Sat",
-      "playerLabel": "الملكوت • Almalakoot Sat",
-      "action": "video:https://fastly.live.brightcove.com/6405556448112/eu-central-1/6415808954001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibGswN2VmLmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjQxNTgwODk1NDAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2NDE1ODA4OTU0MDAxIl0sImp0aSI6IjY0MDU1NTY0NDgxMTIifQ.6BHQLmmOL7usuUyHCJfalya03M5fnMbecabt4hQfbgk/playlist-hls.m3u8",
-      "background": "#16324F"
-    },
-    {
-      "title": "13",
-      "titleFooter": "الكرازة • El Keraza TV",
-      "playerLabel": "الكرازة • El Keraza TV",
-      "action": "link:https://www.youtube.com/embed/-l1M3OjXeCI?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
-      "background": "#16324F"
-    },
-    {
-      "title": "14",
-      "titleFooter": "الحرية • Al Horreya TV",
-      "playerLabel": "الحرية • Al Horreya TV",
-      "action": "video:http://media.smc-host.com:1935/alhorreya.tv/mp4:alhorreya3/playlist.m3u8",
-      "background": "#16324F",
-      "image": "https://i.imgur.com/EK75DMJ.png"
-    },
-    {
-      "title": "15",
-      "titleFooter": "سات 7 عربي • SAT-7 Arabic",
-      "playerLabel": "سات 7 عربي • SAT-7 Arabic",
-      "action": "video:https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist.m3u8",
-      "background": "#16324F"
-    },
-    {
-      "title": "16",
-      "titleFooter": "نورسات • Noursat",
-      "playerLabel": "نورسات • Noursat",
-      "action": "video:https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
-      "background": "#16324F",
-      "image": "https://i.imgur.com/6Zs5rx4.png"
-    },
-    {
-      "title": "17",
-      "titleFooter": "نور القداس • Nour Al Koddass",
-      "playerLabel": "نور القداس • Nour Al Koddass",
-      "action": "video:https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8",
-      "background": "#16324F"
-    },
-    {
-      "title": "18",
-      "titleFooter": "نور الشرق • Nour Al Sharq",
-      "playerLabel": "نور الشرق • Nour Al Sharq",
-      "action": "video:https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8",
-      "background": "#16324F"
-    },
-    {
-      "title": "19",
       "titleFooter": "الحياة المسيحية • Al Hayat TV",
       "playerLabel": "الحياة المسيحية • Al Hayat TV",
       "action": "video:https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8",
@@ -157,14 +104,14 @@
       "image": "https://i.imgur.com/M8ZuzeB.png"
     },
     {
-      "title": "20",
+      "title": "13",
       "titleFooter": "المعجزة • Miracle Channel",
       "playerLabel": "المعجزة • Miracle Channel",
       "action": "video:https://live.miracleonline.org/hls/miracle1.m3u8",
       "background": "#16324F"
     },
     {
-      "title": "21",
+      "title": "14",
       "titleFooter": "البشارة • Elbeshara GTV",
       "playerLabel": "البشارة • Elbeshara GTV",
       "action": "video:http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8",
@@ -172,7 +119,46 @@
       "image": "https://i.imgur.com/b0Wx7pE.png"
     },
     {
-      "title": "22",
+      "title": "15",
+      "titleFooter": "لوف وورلد عربي • LoveWorld Arabic",
+      "playerLabel": "لوف وورلد عربي • LoveWorld Arabic",
+      "action": "video:https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
+      "background": "#16324F",
+      "image": "https://i.imgur.com/KYMjRjK.png"
+    },
+    {
+      "title": "16",
+      "titleFooter": "أغابي • Aghapy TV",
+      "playerLabel": "أغابي • Aghapy TV",
+      "action": "video:https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8",
+      "background": "#16324F",
+      "image": "https://upload.wikimedia.org/wikipedia/en/e/eb/AghapyTV.jpg"
+    },
+    {
+      "title": "17",
+      "titleFooter": "سي تي في • CTV Egypt",
+      "playerLabel": "سي تي في • CTV Egypt",
+      "action": "video:https://ctv.icopts.app/CTV/index.fmp4.m3u8",
+      "background": "#16324F",
+      "image": "https://www.ctvchannel.tv/images/CTV-logo-white.png"
+    },
+    {
+      "title": "18",
+      "titleFooter": "مي سات • ME Sat",
+      "playerLabel": "مي سات • ME Sat",
+      "action": "link:https://www.youtube.com/embed/XLSjQgqldkM?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1",
+      "background": "#16324F"
+    },
+    {
+      "title": "19",
+      "titleFooter": "لوجوس • Logos TV",
+      "playerLabel": "لوجوس • Logos TV",
+      "action": "video:https://5aafcc5de91f1.streamlock.net/logoschannel.com/logostv.smil/playlist.m3u8",
+      "background": "#16324F",
+      "image": "https://i.imgur.com/h8DioXU.png"
+    },
+    {
+      "title": "20",
       "titleFooter": "الشباب المسيحي • CYC",
       "playerLabel": "الشباب المسيحي • CYC",
       "action": "video:http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8",
@@ -180,20 +166,34 @@
       "image": "https://i.imgur.com/61eV77C.png"
     },
     {
+      "title": "21",
+      "titleFooter": "نورسات • Noursat",
+      "playerLabel": "نورسات • Noursat",
+      "action": "video:https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
+      "background": "#16324F",
+      "image": "https://i.imgur.com/6Zs5rx4.png"
+    },
+    {
+      "title": "22",
+      "titleFooter": "نور القداس • Nour Al Koddass",
+      "playerLabel": "نور القداس • Nour Al Koddass",
+      "action": "video:https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8",
+      "background": "#16324F"
+    },
+    {
       "title": "23",
+      "titleFooter": "نور الشرق • Nour Al Sharq",
+      "playerLabel": "نور الشرق • Nour Al Sharq",
+      "action": "video:https://svs.itworkscdn.net/nour8satlive/livestream/playlist.m3u8",
+      "background": "#16324F"
+    },
+    {
+      "title": "24",
       "titleFooter": "شاريتي • Charity TV",
       "playerLabel": "شاريتي • Charity TV",
       "action": "video:https://652930de05533.streamlock.net/live/ngrp:livestream_all/playlist.m3u8",
       "background": "#16324F",
       "image": "https://i.imgur.com/U9z8WBY.png"
-    },
-    {
-      "title": "24",
-      "titleFooter": "لوف وورلد عربي • LoveWorld Arabic",
-      "playerLabel": "لوف وورلد عربي • LoveWorld Arabic",
-      "action": "video:https://go5lm6a6dawb-hls-live.5centscdn.com/lwarabic/53132d996b4263ec0d7b602292c46eaf.sdp/playlist.m3u8",
-      "background": "#16324F",
-      "image": "https://i.imgur.com/KYMjRjK.png"
     },
     {
       "title": "25",
