@@ -1,0 +1,31 @@
+name: Refresh YouTube Live Channels
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh YouTube live video IDs
+        run: python scripts/refresh_youtube.py
+      - name: Commit & push if updated
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add msx/channels.json family_tv.m3u tizen-app/js/channels_fallback.js
+            git commit -m "chore: refresh YouTube Live channel IDs"
+            git push
+          else
+            echo "No changes to commit."
+          fi

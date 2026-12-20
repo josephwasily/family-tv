@@ -14,10 +14,12 @@
   var digitTimer = null;
   var retryTimer = null;
   var retryCount = 0;
-  var activeEngine = "none"; // "avplay" | "html5"
+  var activeEngine = "none"; // "avplay" | "html5" | "youtube"
 
   var avPlayerObj = document.getElementById("av-player");
   var html5Video = document.getElementById("html5-player");
+  var ytPlayer = document.getElementById("yt-player");
+  var ytShield = document.getElementById("yt-shield");
   var statusOverlay = document.getElementById("status-overlay");
   var statusSpinner = document.getElementById("status-spinner");
   var statusTitle = document.getElementById("status-title");
@@ -30,9 +32,34 @@
   var bannerName = document.getElementById("banner-name");
   var drawer = document.getElementById("channel-drawer");
   var drawerList = document.getElementById("drawer-list");
+  var chipRed = document.getElementById("chip-red");
+  var chipGreen = document.getElementById("chip-green");
+  var chipYellow = document.getElementById("chip-yellow");
 
   function pad2(n) {
     return (n < 10 ? "0" : "") + n;
+  }
+
+  function groupLabel(group) {
+    if (group === "egyptian") return "قنوات مصرية";
+    if (group === "kids") return "قنوات الأطفال";
+    return "قنوات مسيحية";
+  }
+
+  function findFirstGroupIdx(group) {
+    for (var i = 0; i < channels.length; i++) {
+      if (channels[i].group === group) return i;
+    }
+    return 0;
+  }
+
+  function updateFooterChips() {
+    var cIdx = findFirstGroupIdx("christian");
+    var eIdx = findFirstGroupIdx("egyptian");
+    var kIdx = findFirstGroupIdx("kids");
+    if (chipRed) chipRed.textContent = "أحمر: مسيحي " + (cIdx + 1);
+    if (chipGreen) chipGreen.textContent = "أخضر: مصري " + (eIdx + 1);
+    if (chipYellow) chipYellow.textContent = "أصفر: أطفال " + (kIdx + 1);
   }
 
   function showStatus(title, sub, spinning) {
@@ -50,13 +77,10 @@
     if (!ch) return;
     bannerNum.textContent = pad2(idx + 1);
     bannerName.textContent = ch.name;
-    var isEg = ch.group === "egyptian";
-    bannerGroup.textContent = isEg ? "قنوات مصرية" : "قنوات مسيحية";
-    if (isEg) {
-      infoBanner.classList.add("egyptian");
-    } else {
-      infoBanner.classList.remove("egyptian");
-    }
+    bannerGroup.textContent = groupLabel(ch.group);
+    infoBanner.classList.remove("egyptian", "kids");
+    if (ch.group === "egyptian") infoBanner.classList.add("egyptian");
+    else if (ch.group === "kids") infoBanner.classList.add("kids");
     infoBanner.classList.remove("hidden");
     if (bannerTimer) clearTimeout(bannerTimer);
     if (durationMs !== 0) {
@@ -68,27 +92,22 @@
 
   function renderDrawer() {
     drawerList.innerHTML = "";
-    var addedChr = false;
-    var addedEg = false;
+    var lastGroup = "";
+    updateFooterChips();
 
     for (var i = 0; i < channels.length; i++) {
       var ch = channels[i];
-      if (ch.group !== "egyptian" && !addedChr) {
-        addedChr = true;
-        var h1 = document.createElement("div");
-        h1.className = "section-hdr chr";
-        h1.textContent = "✦ القنوات المسيحية";
-        drawerList.appendChild(h1);
-      } else if (ch.group === "egyptian" && !addedEg) {
-        addedEg = true;
-        var h2 = document.createElement("div");
-        h2.className = "section-hdr eg";
-        h2.textContent = "✦ القنوات المصرية";
-        drawerList.appendChild(h2);
+      var grp = ch.group || "christian";
+      if (grp !== lastGroup) {
+        lastGroup = grp;
+        var hdr = document.createElement("div");
+        hdr.className = "section-hdr " + grp;
+        hdr.textContent = "✦ " + groupLabel(grp);
+        drawerList.appendChild(hdr);
       }
 
       var row = document.createElement("div");
-      row.className = "ch-row" + (ch.group === "egyptian" ? " eg" : "") + (i === focusedIdx ? " selected" : "");
+      row.className = "ch-row " + grp + (i === focusedIdx ? " selected" : "");
       row.setAttribute("data-idx", String(i));
 
       var num = document.createElement("div");
@@ -101,6 +120,13 @@
 
       row.appendChild(num);
       row.appendChild(nm);
+
+      if (ch.type === "youtube") {
+        var tag = document.createElement("div");
+        tag.className = "ch-tag";
+        tag.textContent = "YT";
+        row.appendChild(tag);
+      }
 
       if (i === currentIdx) {
         var pl = document.createElement("div");
@@ -125,11 +151,8 @@
     var rows = drawerList.querySelectorAll(".ch-row");
     for (var i = 0; i < rows.length; i++) {
       var idx = parseInt(rows[i].getAttribute("data-idx"), 10);
-      if (idx === focusedIdx) {
-        rows[i].classList.add("selected");
-      } else {
-        rows[i].classList.remove("selected");
-      }
+      if (idx === focusedIdx) rows[i].classList.add("selected");
+      else rows[i].classList.remove("selected");
     }
     scrollSelectedIntoView();
   }
@@ -181,6 +204,11 @@
       html5Video.load();
       html5Video.style.display = "none";
     } catch (e) {}
+    try {
+      ytPlayer.style.display = "none";
+      ytPlayer.src = "about:blank";
+      ytShield.classList.add("hidden");
+    } catch (e) {}
     activeEngine = "none";
   }
 
@@ -188,9 +216,44 @@
     return typeof window.webapis !== "undefined" && webapis.avplay && typeof webapis.avplay.open === "function";
   }
 
+  function extractYouTubeEmbed(ch) {
+    if (ch.type === "youtube" && ch.url.indexOf("youtube.com/embed/") !== -1) {
+      return ch.url;
+    }
+    var u = String(ch.url || "");
+    if (u.indexOf("youtube.com/embed/") !== -1) {
+      return u;
+    }
+    var m = u.match(/[?&]v=([A-Za-z0-9_-]{11})/);
+    if (m) {
+      return "https://www.youtube.com/embed/" + m[1] + "?autoplay=1&rel=0&controls=0&playsinline=1&modestbranding=1";
+    }
+    return null;
+  }
+
+  function playWithYouTube(ch, idx, embedUrl) {
+    activeEngine = "youtube";
+    avPlayerObj.style.display = "none";
+    html5Video.style.display = "none";
+    ytPlayer.style.display = "block";
+    ytShield.classList.remove("hidden");
+    ytPlayer.onload = function () {
+      if (idx !== currentIdx) return;
+      hideStatus();
+      try { window.focus(); } catch (e) {}
+    };
+    ytPlayer.src = embedUrl;
+    // Safety hide spinner after 3.5s
+    setTimeout(function () {
+      if (idx === currentIdx && activeEngine === "youtube") hideStatus();
+    }, 3500);
+  }
+
   function playWithHTML5(ch, idx) {
     activeEngine = "html5";
     avPlayerObj.style.display = "none";
+    ytPlayer.style.display = "none";
+    ytShield.classList.add("hidden");
     html5Video.style.display = "block";
     html5Video.src = ch.url;
     html5Video.onplaying = function () {
@@ -229,6 +292,8 @@
   function playWithAVPlay(ch, idx) {
     activeEngine = "avplay";
     html5Video.style.display = "none";
+    ytPlayer.style.display = "none";
+    ytShield.classList.add("hidden");
     avPlayerObj.style.display = "block";
     try {
       webapis.avplay.open(ch.url);
@@ -251,7 +316,6 @@
         },
         onerror: function () {
           if (idx !== currentIdx) return;
-          // Fallback directly to HTML5 video for fmp4 / tricky HTTPS streams
           stopPlayers();
           playWithHTML5(ch, idx);
         }
@@ -295,7 +359,10 @@
     showStatus("جاري التحميل...", pad2(currentIdx + 1) + " • " + ch.name, true);
     showBanner(ch, currentIdx, 4200);
 
-    if (hasAVPlay()) {
+    var ytEmbed = extractYouTubeEmbed(ch);
+    if (ytEmbed) {
+      playWithYouTube(ch, currentIdx, ytEmbed);
+    } else if (hasAVPlay()) {
       playWithAVPlay(ch, currentIdx);
     } else {
       playWithHTML5(ch, currentIdx);
@@ -324,7 +391,8 @@
     if (typeof window.tizen === "undefined" || !tizen.tvinputdevice) return;
     var keys = [
       "ChannelUp", "ChannelDown", "ChannelList", "Guide", "Info",
-      "ColorF0Red", "ColorF1Green", "MediaPlay", "MediaPause", "MediaStop",
+      "ColorF0Red", "ColorF1Green", "ColorF2Yellow",
+      "MediaPlay", "MediaPause", "MediaStop",
       "0", "1", "2", "3", "4", "5", "6", "7", "8", "9"
     ];
     for (var i = 0; i < keys.length; i++) {
@@ -334,25 +402,16 @@
     }
   }
 
-  function findFirstGroupIdx(group) {
-    for (var i = 0; i < channels.length; i++) {
-      if (channels[i].group === group) return i;
-    }
-    return 0;
-  }
-
   function onKeyDown(e) {
     var code = e.keyCode;
     var key = e.key || "";
 
-    // Digits 0-9 (keyCode 48-57)
     if (code >= 48 && code <= 57) {
       e.preventDefault();
       handleDigit(code - 48);
       return;
     }
 
-    // Channel Up / Down (427 / 428)
     if (code === 427 || key === "ChannelUp") {
       e.preventDefault();
       if (drawerOpen) closeDrawer();
@@ -366,30 +425,31 @@
       return;
     }
 
-    // Red -> first Christian Arabic (#1)
     if (code === 403 || key === "ColorF0Red") {
       e.preventDefault();
       if (drawerOpen) closeDrawer();
       tuneChannel(findFirstGroupIdx("christian"));
       return;
     }
-
-    // Green -> first Egyptian (#15)
     if (code === 404 || key === "ColorF1Green") {
       e.preventDefault();
       if (drawerOpen) closeDrawer();
       tuneChannel(findFirstGroupIdx("egyptian"));
       return;
     }
+    if (code === 405 || key === "ColorF2Yellow") {
+      e.preventDefault();
+      if (drawerOpen) closeDrawer();
+      tuneChannel(findFirstGroupIdx("kids"));
+      return;
+    }
 
-    // Info (457)
     if (code === 457 || key === "Info") {
       e.preventDefault();
       showBanner(channels[currentIdx], currentIdx, 5000);
       return;
     }
 
-    // Guide (458) or ChannelList (10073)
     if (code === 458 || code === 10073 || key === "Guide" || key === "ChannelList") {
       e.preventDefault();
       if (drawerOpen) closeDrawer();
@@ -397,7 +457,6 @@
       return;
     }
 
-    // Return / Back (10009 / 27)
     if (code === 10009 || code === 27 || key === "Escape" || key === "GoBack") {
       e.preventDefault();
       if (drawerOpen) {
@@ -411,35 +470,33 @@
       return;
     }
 
-    // Navigation inside open drawer
     if (drawerOpen) {
-      if (code === 38) { // Up
+      if (code === 38) {
         e.preventDefault();
         focusedIdx = (focusedIdx - 1 + channels.length) % channels.length;
         updateDrawerSelection();
-      } else if (code === 40) { // Down
+      } else if (code === 40) {
         e.preventDefault();
         focusedIdx = (focusedIdx + 1) % channels.length;
         updateDrawerSelection();
-      } else if (code === 13) { // OK / Enter
+      } else if (code === 13) {
         e.preventDefault();
         closeDrawer();
         tuneChannel(focusedIdx);
-      } else if (code === 37 || code === 39) { // Left / Right closes drawer
+      } else if (code === 37 || code === 39) {
         e.preventDefault();
         closeDrawer();
       }
       return;
     }
 
-    // Navigation when watching live TV (drawer closed)
-    if (code === 38) { // Up acts like CH+
+    if (code === 38) {
       e.preventDefault();
       tuneChannel(currentIdx + 1);
-    } else if (code === 40) { // Down acts like CH-
+    } else if (code === 40) {
       e.preventDefault();
       tuneChannel(currentIdx - 1);
-    } else if (code === 13 || code === 37 || code === 39) { // OK / Left / Right opens channel list
+    } else if (code === 13 || code === 37 || code === 39) {
       e.preventDefault();
       openDrawer();
     }
@@ -451,22 +508,32 @@
     for (var i = 0; i < json.items.length; i++) {
       var it = json.items[i];
       var action = String(it.action || "");
-      if (action.indexOf("video:") !== 0) continue;
-      var url = action.slice(6);
+      var type = "hls";
+      var url = "";
+      if (action.indexOf("video:") === 0) {
+        url = action.slice(6);
+      } else if (action.indexOf("link:") === 0 && action.indexOf("youtube.com/embed/") !== -1) {
+        type = "youtube";
+        url = action.slice(5);
+      } else {
+        continue;
+      }
       var bg = String(it.background || "").toLowerCase();
-      var grp = bg === "#1e3a2f" ? "egyptian" : "christian";
+      var grp = "christian";
+      if (bg === "#1e3a2f") grp = "egyptian";
+      else if (bg === "#2a244d") grp = "kids";
       parsed.push({
         name: it.playerLabel || it.titleFooter || it.title || ("Channel " + (i + 1)),
         url: url,
         logo: it.image || "",
-        group: grp
+        group: grp,
+        type: type
       });
     }
     return parsed.length ? parsed : null;
   }
 
   function syncRemoteChannels() {
-    // Load cached copy first if available
     try {
       var cached = localStorage.getItem(STORAGE_CACHE_KEY);
       if (cached) {
@@ -477,7 +544,6 @@
       }
     } catch (e) {}
 
-    // Refresh silently from GitHub Pages so updates apply automatically
     var xhr = new XMLHttpRequest();
     xhr.open("GET", REMOTE_JSON_URL + "?t=" + Date.now(), true);
     xhr.timeout = 8000;
@@ -490,6 +556,7 @@
             try {
               localStorage.setItem(STORAGE_CACHE_KEY, JSON.stringify(fresh));
             } catch (e) {}
+            updateFooterChips();
             if (drawerOpen) renderDrawer();
           }
         } catch (e) {}
@@ -503,6 +570,7 @@
   function init() {
     registerKeys();
     syncRemoteChannels();
+    updateFooterChips();
     document.addEventListener("keydown", onKeyDown);
 
     try {
@@ -512,7 +580,6 @@
       }
     } catch (e) {}
 
-    // Auto-start Live TV immediately!
     tuneChannel(currentIdx);
   }
 

@@ -16,19 +16,36 @@ html, body {
 }
 
 #av-player,
-#html5-player {
+#html5-player,
+#yt-player,
+#yt-shield {
   position: fixed;
   top: 0;
   left: 0;
   width: 1920px;
   height: 1080px;
   background: #000000;
+  border: 0;
+}
+
+#av-player,
+#html5-player {
   z-index: 1;
 }
 
 #html5-player {
   display: none;
   object-fit: contain;
+}
+
+#yt-player {
+  display: none;
+  z-index: 2;
+}
+
+#yt-shield {
+  z-index: 3;
+  background: transparent;
 }
 
 .hidden {
@@ -146,6 +163,15 @@ html, body {
   border-color: rgba(43, 182, 115, 0.6);
 }
 
+#info-banner.kids #banner-num {
+  background: #a78bfa;
+  color: #1e1338;
+}
+
+#info-banner.kids {
+  border-color: rgba(167, 139, 250, 0.6);
+}
+
 .banner-body {
   flex: 1;
 }
@@ -159,6 +185,10 @@ html, body {
 
 #info-banner.egyptian #banner-group {
   color: #5ee6a5;
+}
+
+#info-banner.kids #banner-group {
+  color: #c4b5fd;
 }
 
 #banner-name {
@@ -197,12 +227,12 @@ html, body {
   background: #ffffff;
 }
 
-/* Channel List Side Drawer (Live-TV style) */
+/* Channel List Side Drawer */
 #channel-drawer {
   position: fixed;
   top: 0;
   right: 0;
-  width: 740px;
+  width: 760px;
   height: 1080px;
   z-index: 40;
   display: flex;
@@ -239,29 +269,23 @@ html, body {
   font-size: 28px;
   font-weight: 800;
   padding: 16px 20px 10px;
-  margin-top: 8px;
+  margin-top: 12px;
   border-radius: 12px;
 }
 
-.section-hdr.chr {
-  color: #f4c95d;
-}
-
-.section-hdr.eg {
-  color: #5ee6a5;
-  margin-top: 22px;
-}
+.section-hdr.christian { color: #f4c95d; }
+.section-hdr.egyptian { color: #5ee6a5; margin-top: 22px; }
+.section-hdr.kids { color: #c4b5fd; margin-top: 22px; }
 
 .ch-row {
   display: flex;
   align-items: center;
-  gap: 22px;
-  padding: 18px 22px;
+  gap: 20px;
+  padding: 17px 22px;
   margin-bottom: 10px;
   border-radius: 18px;
   background: rgba(255, 255, 255, 0.06);
   border: 3px solid transparent;
-  transition: background 0.1s, border-color 0.1s;
 }
 
 .ch-row .ch-num {
@@ -278,19 +302,34 @@ html, body {
   direction: ltr;
 }
 
-.ch-row.eg .ch-num {
+.ch-row.egyptian .ch-num {
   background: rgba(20, 62, 46, 0.95);
   color: #5ee6a5;
 }
 
+.ch-row.kids .ch-num {
+  background: rgba(46, 33, 84, 0.95);
+  color: #c4b5fd;
+}
+
 .ch-row .ch-name {
   flex: 1;
-  font-size: 34px;
+  font-size: 33px;
   font-weight: 700;
   color: #f1f5f9;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.ch-row .ch-tag {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fca5a5;
+  background: rgba(220, 38, 38, 0.25);
+  padding: 4px 10px;
+  border-radius: 8px;
+  direction: ltr;
 }
 
 .ch-row .ch-playing {
@@ -304,9 +343,14 @@ html, body {
   border-color: #f4c95d;
 }
 
-.ch-row.eg.selected {
+.ch-row.egyptian.selected {
   background: rgba(43, 182, 115, 0.24);
   border-color: #5ee6a5;
+}
+
+.ch-row.kids.selected {
+  background: rgba(167, 139, 250, 0.24);
+  border-color: #c4b5fd;
 }
 
 .ch-row.selected .ch-name {
@@ -314,21 +358,22 @@ html, body {
 }
 
 .drawer-footer {
-  padding: 20px 30px;
+  padding: 18px 24px;
   border-top: 2px solid rgba(255, 255, 255, 0.12);
   display: flex;
-  gap: 14px;
+  gap: 10px;
   justify-content: center;
   flex-wrap: wrap;
 }
 
 .chip {
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 700;
-  padding: 8px 18px;
+  padding: 7px 16px;
   border-radius: 999px;
 }
 
 .chip.red { background: rgba(220, 38, 38, 0.35); border: 2px solid #ef4444; color: #fecaca; }
 .chip.green { background: rgba(22, 163, 74, 0.35); border: 2px solid #22c55e; color: #bbf7d0; }
+.chip.yellow { background: rgba(139, 92, 246, 0.35); border: 2px solid #a78bfa; color: #ddd6fe; }
 .chip.gray { background: rgba(148, 163, 184, 0.2); border: 2px solid #94a3b8; color: #e2e8f0; }
