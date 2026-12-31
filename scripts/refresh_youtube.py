@@ -28,10 +28,17 @@ YT_CHANNELS = [
         "after_contains": "dmc دراما",
         "background": "#1E3A2F",
     },
+    {
+        "label": "MBC مصر كوميدي • MBC Masr Comedy",
+        "handle": "@MBCMASRComedy",
+        "after_contains": "mbc مصر دراما",
+        "background": "#1E3A2F",
+    },
 ]
 
-# Auto-watch iptv-org master Egypt playlist for Sada El Balad & Panorama whenever bots add a live stream
+# Auto-watch iptv-org master Egypt playlist for Sada El Balad, Panorama & MBC Masr Comedy whenever bots add a live stream
 AUTO_WATCH_M3U = [
+    ("MBC مصر كوميدي • MBC Masr Comedy",   "mbcmasrcomedy",       "mbc مصر دراما"),
     ("صدى البلد • Sada El Balad",          "sadaelbalad.eg",      "dmc دراما"),
     ("صدى البلد 2 • Sada El Balad 2",      "sadaelbalad2.eg",     "صدى البلد"),
     ("صدى البلد دراما • Sada Drama",       "sadaelbaladdrama.eg", "صدى البلد"),
