@@ -210,6 +210,13 @@ window.FAMILY_TV_FALLBACK = [
     "type": "hls"
   },
   {
+    "name": "بانوراما فود • Panorama Food",
+    "url": "http://185.9.2.18/chid_367/index.m3u8",
+    "logo": "",
+    "group": "egyptian",
+    "type": "hls"
+  },
+  {
     "name": "فتافيت • Fatafeat",
     "url": "http://edge01.cdn.omxx.net/live/ar/ae/osn/fatafeat/index.m3u8",
     "logo": "",
